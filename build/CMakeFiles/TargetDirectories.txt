@@ -1,0 +1,3 @@
+/Users/chrisoxner/Documents/projects/c++/professional_c++/employee/build/CMakeFiles/employee_test.dir
+/Users/chrisoxner/Documents/projects/c++/professional_c++/employee/build/CMakeFiles/edit_cache.dir
+/Users/chrisoxner/Documents/projects/c++/professional_c++/employee/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,8 @@
+ninja_dyndep_version = 1.0
+build CMakeFiles/employee_test.dir/EmployeeTest.cpp.o: dyndep | CMakeFiles/employee_test.dir/employee.pcm
+
+build CMakeFiles/employee_test.dir/Employee.cpp.o: dyndep | CMakeFiles/employee_test.dir/employee.pcm
+
+build CMakeFiles/employee_test.dir/Employee.cppm.o | CMakeFiles/employee_test.dir/employee.pcm: dyndep
+  restat = 1
+

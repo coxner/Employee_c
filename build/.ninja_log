@@ -1,0 +1,9 @@
+# ninja log v7
+1	272	1795874135076027655	CMakeFiles/employee_test.dir/Employee.cpp.o.ddi	991c6c9ad09ba83f
+1	272	1795874135075345191	CMakeFiles/employee_test.dir/EmployeeTest.cpp.o.ddi	e86a130cfc41c634
+2	272	1795874135076399699	CMakeFiles/employee_test.dir/Employee.cppm.o.ddi	b487735463bcc2f2
+272	286	1795874135359416296	CMakeFiles/employee_test.dir/CXX.dd	a18e90d20fb0853a
+272	286	1795874135359416296	CMakeFiles/employee_test.dir/CXXModules.json	a18e90d20fb0853a
+272	286	1795874135359416296	CMakeFiles/employee_test.dir/EmployeeTest.cpp.o.modmap	a18e90d20fb0853a
+272	286	1795874135359416296	CMakeFiles/employee_test.dir/Employee.cpp.o.modmap	a18e90d20fb0853a
+272	286	1795874135359416296	CMakeFiles/employee_test.dir/Employee.cppm.o.modmap	a18e90d20fb0853a
